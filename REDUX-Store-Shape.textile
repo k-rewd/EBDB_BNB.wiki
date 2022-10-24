@@ -1,3 +1,4 @@
+```
 store = {
  &nbsp;&nbsp;&nbsp;session: {
  &nbsp;&nbsp;&nbsp;user: {&nbsp;}
@@ -11,3 +12,4 @@ store = {
     &nbsp;&nbsp;&nbsp; spotsReviews: {&nbsp;},
   &nbsp;}
 };
+```
