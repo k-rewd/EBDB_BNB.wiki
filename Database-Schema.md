@@ -1,4 +1,3 @@
 Welcome to the EBDB_BNB wiki!
 
-<a href="https://i.pinimg.com/originals/34/90/aa/3490aa998d1abe961178cd827500926d.jpg">
-<img src="https://i.pinimg.com/originals/34/90/aa/3490aa998d1abe961178cd827500926d.jpg" style="margin: 0px; padding: 0px;" title="EBDBBnB Logo/>
+<img src="https://drive.google.com/uc?export=view&id=1t7kY5C2v2BTFjSOr-HPMDPr3lTDrxjU8" style="width: 650px; max-width: 100%; height: auto" title="Airbnb Schema" />
