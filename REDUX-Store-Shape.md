@@ -1,21 +1,14 @@
 store = {
 
-     session: {
-
-          user: { }
-
+ session: {
+    user: {}
 },
-
-     spots:   {
-
-          allSpots: { },
-          singleSpot: { },
-
+ spots:   {
+    allSpots: {},
+    singleSpot: {},
 },
-
-     reviews: {
-
-          userReviews: { },
-          spotsReviews: { },
-
+ reviews: {
+    userReviews: {},
+    spotsReviews: {},
+  }
 };
