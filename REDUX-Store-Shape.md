@@ -1,4 +1,4 @@
-`store = {
+store = {
 
      session: {
 
@@ -19,5 +19,3 @@
           spotsReviews: { },
 
 };
-
-`
