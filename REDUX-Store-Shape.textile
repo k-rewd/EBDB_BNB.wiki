@@ -1,0 +1,13 @@
+store = {
+ &nbsp;&nbsp;&nbsp;session: {
+ &nbsp;&nbsp;&nbsp;user: {&nbsp;}
+},
+ &nbsp;spots:   {
+   &nbsp;&nbsp;&nbsp; &nbsp;allSpots: {&nbsp;},
+   &nbsp;&nbsp;&nbsp; &nbsp;singleSpot: {&nbsp;},
+},
+ &nbsp;reviews: {
+   &nbsp;&nbsp;&nbsp; userReviews: {&nbsp;},
+    &nbsp;&nbsp;&nbsp; spotsReviews: {&nbsp;},
+  &nbsp;}
+};
